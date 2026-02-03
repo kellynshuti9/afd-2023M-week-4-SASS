@@ -1,0 +1,45 @@
+@import 'variables';
+@import 'mixins';
+
+body {
+  font-family: $font-stack;
+  margin: 0;
+  padding: 0;
+  color: $text-color;
+  background-color: $primary-color;
+}
+
+a {
+  text-decoration: none;
+  color: $text-color;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+header {
+  background-color: $primary-color;
+  color: $text-color;
+  padding: 1rem;
+  @include flex-center;
+  flex-direction: column;
+
+  nav ul {
+    @include flex-center;
+    list-style: none;
+    padding: 0;
+    margin: 1rem 0;
+
+    li {
+      margin: 0 1rem;
+    }
+  }
+}
+
+footer {
+  background-color: $primary-color;
+  color: $text-color;
+  text-align: center;
+  padding: 1rem;
+}
